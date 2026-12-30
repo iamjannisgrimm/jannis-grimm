@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy policy | Vision OS Gmail</title>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body>
+    <nav aria-label="Vision OS Gmail"><a href="index.html">Vision OS Gmail</a><a href="privacy.html" aria-current="page">Privacy policy</a><a href="terms.html">Terms of service</a></nav>
+    <main>
+      <header>
+        <h1>Privacy policy</h1>
+        <p>This policy explains how Jannis Grimm’s Vision OS Gmail integration uses Google account and mailbox data.</p>
+      </header>
+      <section>
+        <h2>What the integration accesses</h2>
+        <p>Google grants offline access through the gmail.modify permission. Vision OS uses your email address to identify the mailbox. It retrieves message and thread identifiers, headers, snippets, text and read status to list, search and display mail. It uses recipient addresses and message text to create drafts and deliver approved mail.</p>
+      </section>
+      <section>
+        <h2>Who receives mail data</h2>
+        <p>The Vision OS backend processes requests using hosted Supabase infrastructure. It returns requested data to authorized clients, including AI tools such as Claude or Codex and their model providers. Connected sessions may request mail without a separate prompt for each read. Company access also permits your active task sessions for that company. Review each provider’s data controls and retention settings before enabling access. Only use providers configured to protect mail and exclude it from general model training.</p>
+      </section>
+      <section>
+        <h2>Storage and retention</h2>
+        <p>The backend stores your mailbox address, access settings, encrypted Google refresh token and request receipts while the mailbox is connected. It encrypts pending outgoing content and clears it when rejected or claimed for delivery. The integration retrieves inbox content on demand. Mail included in conversations, task records or logs can remain under those systems’ retention policies.</p>
+      </section>
+      <section>
+        <h2>Remove access and data</h2>
+        <p>Disconnect in Settings → Integrations to remove the connection, stored token, pending requests and receipts from the active database. You can also <a href="https://myaccount.google.com/connections">revoke Google access</a>. Messages and drafts remain in Gmail. Delete conversation copies separately in the tools you used. Contact support below for help with access or deletion.</p>
+      </section>
+      <section>
+        <h2>Google data use</h2>
+        <p>Vision OS Gmail’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not sell Google user data, use it for advertising or use it to train general-purpose AI models.</p>
+      </section>
+    </main>
+    <footer>Jannis Grimm <a href="mailto:jannis.sevolu@gmail.com">Contact support</a></footer>
+  </body>
+</html>
